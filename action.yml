@@ -55,7 +55,7 @@ runs:
         exit 1
 
     - id: install
-      uses: ractive/release-workflows/setup@d69f242378f228560fdf2fb7ce851c2d8fb6a11e # v0.8.1
+      uses: ractive/release-workflows/setup@403da0c15ed9afe7b49e33093e772ced534b3e2b # v0.8.3
       with:
         repo: ractive/hyalo
         version: ${{ inputs.version }}
